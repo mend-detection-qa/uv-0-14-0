@@ -1,0 +1,19 @@
+[project]
+name = "uv-cas-hashes-probe"
+version = "0.1.0"
+description = "uv 0.14.0 probe: content-addressed cache, wheel hashes, diamond deps"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "httpx>=0.28",
+    "requests>=2.32",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4",
+    "types-requests>=2.32",
+]
+
+[tool.uv]
+required-version = ">=0.14.0"
