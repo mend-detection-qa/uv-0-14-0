@@ -1,0 +1,213 @@
+version = 1
+revision = 3
+requires-python = ">=3.13"
+
+[[package]]
+name = "anyio"
+version = "4.11.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "idna" },
+    { name = "sniffio" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/source/a/anyio/anyio-4.11.0.tar.gz", hash = "sha256:5f4723a33ec4441b37ffd39a28db30bd0bf24e76135bc0a4cd3caeec032ab6ea" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/py3/a/anyio/anyio-4.11.0-py3-none-any.whl", hash = "sha256:3bf80f741f2736bde50cc208fbb6306467129c808313aab5db87d6a779b493fd" },
+]
+
+[[package]]
+name = "certifi"
+version = "2025.10.5"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/source/c/certifi/certifi-2025.10.5.tar.gz", hash = "sha256:7e238d1ab09dea7aeac6f0bfb4d75490d67e61dd2fa9a91dfa634612cd17f920" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/py3/c/certifi/certifi-2025.10.5-py3-none-any.whl", hash = "sha256:59e81c01546fce269317f597de91b7aed6a233e5bea43c5015c59838842c18e8" },
+]
+
+[[package]]
+name = "charset-normalizer"
+version = "3.4.4"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/source/c/charset-normalizer/charset_normalizer-3.4.4.tar.gz", hash = "sha256:1b3d0f96cc7dd0c4fd928814c7efa5930f24d24afa53b6b1a37406dbce226fa9" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/py3/c/charset-normalizer/charset_normalizer-3.4.4-py3-none-any.whl", hash = "sha256:09c78538ded1970edbe3c05092f13ff21dfdb939b89d4ea24b48aef5fb6d702b" },
+]
+
+[[package]]
+name = "colorama"
+version = "0.4.6"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/source/c/colorama/colorama-0.4.6.tar.gz", hash = "sha256:fcbecf073c3cb81ed71387ced2cd45671f48e209501ac0f7b72bd57fcf3fd699" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/py2.py3/c/colorama/colorama-0.4.6-py2.py3-none-any.whl", hash = "sha256:66ed38f38fd7638d20e3abee0cde0d5264b30adc0ffb9c06e4c75b2a75daf0c2" },
+]
+
+[[package]]
+name = "h11"
+version = "0.16.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/source/h/h11/h11-0.16.0.tar.gz", hash = "sha256:17a715611029eff70f02d483dc947ea6985777faf0aa16818da276ded19e04b0" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/py3/h/h11/h11-0.16.0-py3-none-any.whl", hash = "sha256:9c767086a803362c7019ebe732594a0749bf98f3cf4df7772d26c35707f9413c" },
+]
+
+[[package]]
+name = "httpcore"
+version = "1.0.9"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "certifi" },
+    { name = "h11" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/source/h/httpcore/httpcore-1.0.9.tar.gz", hash = "sha256:7648b459547f6c1c56ff69292c579d9d6831641daebfd7135439f050de6b91c0" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/py3/h/httpcore/httpcore-1.0.9-py3-none-any.whl", hash = "sha256:12c436b657e3c253074b4e4302f0e3efd282858aeff8bb69e566f93080fa8e67" },
+]
+
+[[package]]
+name = "httpx"
+version = "0.28.1"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "anyio" },
+    { name = "certifi" },
+    { name = "httpcore" },
+    { name = "idna" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/source/h/httpx/httpx-0.28.1.tar.gz", hash = "sha256:0891d77235c1a0ebf25d299741e19d6ed5f44907d487503fbf9a98a375e1e4e8" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/py3/h/httpx/httpx-0.28.1-py3-none-any.whl", hash = "sha256:c132ce1d9389e480aab58fe73bc3f3cbd8bcb5ee65995151e7c0abc020d005fd" },
+]
+
+[[package]]
+name = "idna"
+version = "3.11"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/source/i/idna/idna-3.11.tar.gz", hash = "sha256:38047e457d62a74a23c1a8e76866de66d596b360f2a81354a3666066db5e8372" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/py3/i/idna/idna-3.11-py3-none-any.whl", hash = "sha256:c9e78cbcaebd7e1653bdd1cb0b42bbc70597af757854064559c2261c87b358d3" },
+]
+
+[[package]]
+name = "iniconfig"
+version = "2.1.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/source/i/iniconfig/iniconfig-2.1.0.tar.gz", hash = "sha256:d9974230b76bd0c7d67df905ee3daeecf851a55e23863ce254103d3df5ec0505" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/py3/i/iniconfig/iniconfig-2.1.0-py3-none-any.whl", hash = "sha256:c0122d652a0728338c7992779941c5d16a53e4aeb936e1a6956fd497ee3003f0" },
+]
+
+[[package]]
+name = "packaging"
+version = "25.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/source/p/packaging/packaging-25.0.tar.gz", hash = "sha256:9363f699990cfd000aaacedf20404b45098c2c2cf8c9cdf294c706ba21008200" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/py3/p/packaging/packaging-25.0-py3-none-any.whl", hash = "sha256:7c448eeb4147d29bf88a2a7b6518634f8d05bdadd9ee29f82028e92b21ae81c8" },
+]
+
+[[package]]
+name = "pluggy"
+version = "1.6.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/source/p/pluggy/pluggy-1.6.0.tar.gz", hash = "sha256:1b3b36ee03de6903892e4516bc4bc2504935347cbe608dab6aceceb240310800" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/py3/p/pluggy/pluggy-1.6.0-py3-none-any.whl", hash = "sha256:2da533a1f95ec5b052b9197ca8d0ddbd9a12c079664b0d4e4376f61d65d9d987" },
+]
+
+[[package]]
+name = "pygments"
+version = "2.19.2"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/source/p/pygments/pygments-2.19.2.tar.gz", hash = "sha256:cd591f8b392251224bcb53a8f0c611f218f8982b12f21e9d6b693a9ac93cb05a" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/py3/p/pygments/pygments-2.19.2-py3-none-any.whl", hash = "sha256:00d74426075f218bdc91dde1630436bfe29de315b4077b32bb96f73381c9026d" },
+]
+
+[[package]]
+name = "pytest"
+version = "8.4.2"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "colorama", marker = "sys_platform == 'win32'" },
+    { name = "iniconfig" },
+    { name = "packaging" },
+    { name = "pluggy" },
+    { name = "pygments" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/source/p/pytest/pytest-8.4.2.tar.gz", hash = "sha256:96776375937a5476d0c131e4975946d807831d4417eb1cea267a04e60d3bfcb7" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/py3/p/pytest/pytest-8.4.2-py3-none-any.whl", hash = "sha256:83d5e8682204c836848a045e07ec2ca6ac0bedd81b519c8ffb2f25a2a7ffbeaa" },
+]
+
+[[package]]
+name = "requests"
+version = "2.32.5"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "certifi" },
+    { name = "charset-normalizer" },
+    { name = "idna" },
+    { name = "urllib3" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/source/r/requests/requests-2.32.5.tar.gz", hash = "sha256:c1a0aaad9e0d25d1e27ce0f5e03abcc8c8434c1f41c818c65e270a4e14ea7f87" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/py3/r/requests/requests-2.32.5-py3-none-any.whl", hash = "sha256:5035823002b98a053c1458a6df0d66393d2933a99f4a12a7d3b764ae43123cc0" },
+]
+
+[[package]]
+name = "sniffio"
+version = "1.3.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/source/s/sniffio/sniffio-1.3.1.tar.gz", hash = "sha256:df5c0abbb59b9a31623a6fe10ee6bb1cb715f35232ecb2d71b49a5af0cb79794" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/py3/s/sniffio/sniffio-1.3.1-py3-none-any.whl", hash = "sha256:93845c47eb0eb59ae07c0402ba2dabcd89aaa3f47236fcff0d0c72e988fe351e" },
+]
+
+[[package]]
+name = "types-requests"
+version = "2.32.4.20250913"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "urllib3" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/source/t/types-requests/types_requests-2.32.4.20250913.tar.gz", hash = "sha256:00eb53fae11266da28f045f06ebd1872701ae7df04c955839486ff395b19972e" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/py3/t/types-requests/types_requests-2.32.4.20250913-py3-none-any.whl", hash = "sha256:99d58d4eddce86bdc75b22507004227b1b42c6172975894b7c9737a2b6445587" },
+]
+
+[[package]]
+name = "urllib3"
+version = "2.5.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/source/u/urllib3/urllib3-2.5.0.tar.gz", hash = "sha256:8b18cd5c42e8c8ef89b1b6d7f79efee22b6af9449dc05f4c905143b8386875c4" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/py3/u/urllib3/urllib3-2.5.0-py3-none-any.whl", hash = "sha256:7895634029f28e8480f670e5a7c4a714d8000099c47ed199485cbd9fecdcc8c6" },
+]
+
+[[package]]
+name = "uv-cas-hashes-probe"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "httpx" },
+    { name = "requests" },
+]
+
+[package.dev-dependencies]
+dev = [
+    { name = "pytest" },
+    { name = "types-requests" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "httpx", specifier = ">=0.28" },
+    { name = "requests", specifier = ">=2.32" },
+]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "pytest", specifier = ">=8.4" },
+    { name = "types-requests", specifier = ">=2.32" },
+]
